@@ -1,16 +1,1 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg version="1.2" baseProfile="tiny" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" 
-xml:id="svg-root" width="480" height="360" viewBox="0 0 480 360">
-    <title>&lt;solidColor&gt; Example</title>
-  
-    <defs>
-        <solidColor xml:id="solidMaroon" solid-color="maroon" solid-opacity="0.7"/>
-    </defs>
-
-    <g>
-        <circle transform="translate(100, 150)" fill="url(#solidMaroon)" r="30" />
-        <rect fill="url(#solidMaroon)" transform="translate(190, 150)" x="-30" y="-30" width="60" height="60" />
-        <path fill="url(#solidMaroon)" transform="translate(270, 150)"  d="M 0 -30 L 30 30 L -30 30 Z" />
-        <text fill="url(#solidMaroon)" transform="translate(340, 150)" y="21" font-weight="bold" font-size="60">A</text>
-    </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="480" height="360" baseProfile="tiny" version="1.2" viewBox="0 0 480 360" xml:id="svg-root"><title>&lt;solidColor&gt; Example</title><defs><solidColor solid-color="maroon" solid-opacity=".7" xml:id="solidMaroon"/></defs><g><circle r="30" fill="url(#solidMaroon)" transform="translate(100, 150)"/><rect width="60" height="60" x="-30" y="-30" fill="url(#solidMaroon)" transform="translate(190, 150)"/><path fill="url(#solidMaroon)" d="M 0 -30 L 30 30 L -30 30 Z" transform="translate(270, 150)"/><text y="21" fill="url(#solidMaroon)" font-size="60" font-weight="bold" transform="translate(340, 150)">A</text></g></svg>
