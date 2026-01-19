@@ -1,10 +1,1 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg version="1.2" baseProfile="tiny"  viewBox="0 0 220 320"
-    xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-    <title>Basic textflow</title>
-    <textArea font-size="25" font-family="Georgia" x="10" y="10" width="200" 
-        height="300">Tomorrow, and tomorrow, and
-        tomorrow; creeps in this petty pace from day to day, until the last syll&#xAD;able of recorded
-        time. And all our yesterdays have lighted fools the way to dusty death.</textArea>
-    <rect x="5" y="5" width="210" height="310" stroke-width="3" stroke="#777" fill="none"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" baseProfile="tiny" version="1.2" viewBox="0 0 220 320"><title>Basic textflow</title><textArea width="200" height="300" x="10" y="10" font-family="Georgia" font-size="25">Tomorrow, and tomorrow, and tomorrow; creeps in this petty pace from day to day, until the last syll­able of recorded time. And all our yesterdays have lighted fools the way to dusty death.</textArea><rect width="210" height="310" x="5" y="5" fill="none" stroke="#777" stroke-width="3"/></svg>

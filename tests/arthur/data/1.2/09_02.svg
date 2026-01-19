@@ -1,14 +1,1 @@
-<?xml version="1.0"?>
-<svg width="12cm" height="4cm" viewBox="0 0 1200 400"
-     xmlns="http://www.w3.org/2000/svg" version="1.2" baseProfile="tiny">
-  <desc>Example rect02 - rounded rectangles</desc>
-  <!-- Show outline of canvas using 'rect' element -->
-  <rect x="1" y="1" width="1198" height="398"
-        fill="none" stroke="blue" stroke-width="2"/>
-  <rect x="100" y="100" width="400" height="200" rx="50"
-        fill="green" />
-  <g transform="translate(700 210) rotate(-30)">
-    <rect x="0" y="0" width="400" height="200" rx="50"
-          fill="none" stroke="purple" stroke-width="30" />
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="12cm" height="4cm" baseProfile="tiny" version="1.2" viewBox="0 0 1200 400"><desc>Example rect02 - rounded rectangles</desc><rect width="1198" height="398" x="1" y="1" fill="none" stroke="#00f" stroke-width="2"/><rect width="400" height="200" x="100" y="100" fill="green" rx="50"/><g transform="translate(700 210) rotate(-30)"><rect width="400" height="200" x="0" y="0" fill="none" stroke="purple" stroke-width="30" rx="50"/></g></svg>
